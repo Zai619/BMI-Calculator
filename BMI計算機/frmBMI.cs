@@ -7,11 +7,17 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Runtime.InteropServices;
 
 namespace BMI計算機
 {
     public partial class frmBMI : Form
     {
+        [DllImport("user32.dll", CharSet = CharSet.Auto)]
+        private static extern Int32 SendMessage(IntPtr hWnd, int msg, int wParam, [MarshalAs(UnmanagedType.LPWStr)] string lParam);
+
+        // 這是 Windows 定義的「設定提示文字」的代碼
+        private const int EM_SETCUEBANNER = 0x1501;
         public frmBMI()
         {
             InitializeComponent();
@@ -120,6 +126,13 @@ namespace BMI計算機
         }
 
         private void frmBMI_Load(object sender, EventArgs e)
+        {
+            SendMessage(txtHeight.Handle, EM_SETCUEBANNER, 1, "請輸入身高 (cm)...");
+            SendMessage(txtWeight.Handle, EM_SETCUEBANNER, 1, "請輸入體重 (kg)...");
+
+        }
+
+        private void txtWeight_TextChanged(object sender, EventArgs e)
         {
 
         }
