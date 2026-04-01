@@ -49,9 +49,12 @@
             this.grpInput.Controls.Add(this.txtHeight);
             this.grpInput.Controls.Add(this.lblWeight);
             this.grpInput.Controls.Add(this.lblHeight);
-            this.grpInput.Location = new System.Drawing.Point(60, 43);
+            this.grpInput.Font = new System.Drawing.Font("微軟正黑體", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.grpInput.Location = new System.Drawing.Point(34, 27);
+            this.grpInput.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.grpInput.Name = "grpInput";
-            this.grpInput.Size = new System.Drawing.Size(402, 148);
+            this.grpInput.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.grpInput.Size = new System.Drawing.Size(536, 185);
             this.grpInput.TabIndex = 0;
             this.grpInput.TabStop = false;
             this.grpInput.Text = "輸入";
@@ -59,9 +62,10 @@
             // 
             // btnRun
             // 
-            this.btnRun.Location = new System.Drawing.Point(322, 54);
+            this.btnRun.Location = new System.Drawing.Point(429, 68);
+            this.btnRun.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnRun.Name = "btnRun";
-            this.btnRun.Size = new System.Drawing.Size(54, 46);
+            this.btnRun.Size = new System.Drawing.Size(72, 58);
             this.btnRun.TabIndex = 4;
             this.btnRun.Text = "計算";
             this.btnRun.UseVisualStyleBackColor = true;
@@ -70,34 +74,39 @@
             // txtWeight
             // 
             this.txtWeight.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtWeight.Location = new System.Drawing.Point(151, 79);
+            this.txtWeight.Location = new System.Drawing.Point(201, 99);
+            this.txtWeight.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtWeight.Name = "txtWeight";
-            this.txtWeight.Size = new System.Drawing.Size(152, 22);
+            this.txtWeight.Size = new System.Drawing.Size(202, 34);
             this.txtWeight.TabIndex = 3;
             // 
             // txtHeight
             // 
             this.txtHeight.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtHeight.Location = new System.Drawing.Point(150, 45);
+            this.txtHeight.Location = new System.Drawing.Point(200, 56);
+            this.txtHeight.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.txtHeight.Name = "txtHeight";
-            this.txtHeight.Size = new System.Drawing.Size(152, 22);
+            this.txtHeight.Size = new System.Drawing.Size(202, 34);
             this.txtHeight.TabIndex = 2;
             // 
             // lblWeight
             // 
             this.lblWeight.AutoSize = true;
-            this.lblWeight.Location = new System.Drawing.Point(22, 81);
+            this.lblWeight.Location = new System.Drawing.Point(29, 101);
+            this.lblWeight.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblWeight.Name = "lblWeight";
-            this.lblWeight.Size = new System.Drawing.Size(49, 12);
+            this.lblWeight.Size = new System.Drawing.Size(90, 25);
             this.lblWeight.TabIndex = 1;
             this.lblWeight.Text = "體重(kg)";
+            this.lblWeight.Click += new System.EventHandler(this.lblWeight_Click);
             // 
             // lblHeight
             // 
             this.lblHeight.AutoSize = true;
-            this.lblHeight.Location = new System.Drawing.Point(22, 42);
+            this.lblHeight.Location = new System.Drawing.Point(29, 52);
+            this.lblHeight.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblHeight.Name = "lblHeight";
-            this.lblHeight.Size = new System.Drawing.Size(51, 12);
+            this.lblHeight.Size = new System.Drawing.Size(95, 25);
             this.lblHeight.TabIndex = 0;
             this.lblHeight.Text = "身高(cm)";
             // 
@@ -105,19 +114,24 @@
             // 
             this.grpOutput.Controls.Add(this.lblResult);
             this.grpOutput.Controls.Add(this.lblBMI);
-            this.grpOutput.Location = new System.Drawing.Point(65, 236);
+            this.grpOutput.Font = new System.Drawing.Font("微軟正黑體", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.grpOutput.Location = new System.Drawing.Point(34, 260);
+            this.grpOutput.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.grpOutput.Name = "grpOutput";
-            this.grpOutput.Size = new System.Drawing.Size(396, 148);
+            this.grpOutput.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.grpOutput.Size = new System.Drawing.Size(536, 143);
             this.grpOutput.TabIndex = 1;
             this.grpOutput.TabStop = false;
             this.grpOutput.Text = "計算結果";
+            this.grpOutput.Enter += new System.EventHandler(this.grpOutput_Enter);
             // 
             // lblResult
             // 
             this.lblResult.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.lblResult.Location = new System.Drawing.Point(198, 54);
+            this.lblResult.Location = new System.Drawing.Point(264, 68);
+            this.lblResult.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblResult.Name = "lblResult";
-            this.lblResult.Size = new System.Drawing.Size(100, 23);
+            this.lblResult.Size = new System.Drawing.Size(133, 29);
             this.lblResult.TabIndex = 1;
             this.lblResult.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblResult.Click += new System.EventHandler(this.label1_Click_1);
@@ -125,22 +139,26 @@
             // lblBMI
             // 
             this.lblBMI.AutoSize = true;
-            this.lblBMI.Location = new System.Drawing.Point(29, 56);
+            this.lblBMI.Location = new System.Drawing.Point(39, 70);
+            this.lblBMI.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblBMI.Name = "lblBMI";
-            this.lblBMI.Size = new System.Drawing.Size(107, 12);
+            this.lblBMI.Size = new System.Drawing.Size(185, 25);
             this.lblBMI.TabIndex = 0;
             this.lblBMI.Text = "身體質量指數(BMI)";
             // 
             // frmBMI
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.BackColor = System.Drawing.SystemColors.GradientActiveCaption;
+            this.ClientSize = new System.Drawing.Size(605, 436);
             this.Controls.Add(this.grpOutput);
             this.Controls.Add(this.grpInput);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "frmBMI";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "BMI計算機";
+            this.Load += new System.EventHandler(this.frmBMI_Load);
             this.grpInput.ResumeLayout(false);
             this.grpInput.PerformLayout();
             this.grpOutput.ResumeLayout(false);

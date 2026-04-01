@@ -108,5 +108,20 @@ namespace BMI計算機
             this.lblResult.Text = $"{dBMI:F2} ({strResultList[iResultIndex]})";
             this.lblResult.BackColor = colorResult;
         }
+
+        private void lblWeight_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void grpOutput_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void frmBMI_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
